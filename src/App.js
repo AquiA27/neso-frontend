@@ -1,8 +1,8 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import MasaAsistani from "./MasaAsistani";
-import MutfakEkrani from "./MutfakEkrani";
-import AdminPaneli from "./AdminPaneli";
+import MasaAsistani from "./components/MasaAsistani/MasaAsistani";
+import MutfakEkrani from "./components/MutfakEkrani/MutfakEkrani";
+import AdminPaneli from "./components/AdminPaneli/AdminPaneli";
 import "./index.css";
 
 function App() {
